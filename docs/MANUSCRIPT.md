@@ -1,6 +1,6 @@
 # CSMS: Computer Service Management System
 
-**Project Manuscript (Final Version)**
+**Project Manuscript**
 
 Web Systems and Technologies (WS101) · BSIT · Holy Cross of Davao College
 Instructor: John Mari R. Giducos
