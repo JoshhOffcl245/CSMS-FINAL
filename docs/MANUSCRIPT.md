@@ -346,8 +346,6 @@ Re-tested on 2026-12-03 after the final changes: cases 1–10, 14–20, 22, 23, 
 
 ## 7. Challenges Encountered and Lessons Learned
 
-*(Draft — each member should review this section and add their own experience.)*
-
 | Challenge | What we did | Lesson learned |
 |---|---|---|
 | Deleting a customer who still had devices caused a database error. | Used `ON DELETE RESTRICT` foreign keys and caught MySQL error 1451 to show a friendly message. | Let the database protect related data, and translate database errors into plain language for users. |
